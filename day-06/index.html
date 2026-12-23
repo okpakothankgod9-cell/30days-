@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Form</title>
+        <link rel="stylesheet" href="/style.css">
+    </head>
+
+    <body>
+        <main>
+
+            <form action="/submit" method="post">
+                <p>Table form</p>
+                <fieldset id="1">
+                    <legend>Student Information</legend>
+                    <label for="fname">First Name:</label>
+                    <input type="fname" id="fname" name="fname" required><br>
+                    <br>
+                    <label for="lname" id="lname">Last Name:</label>
+                    <input type="lname" id="lname" name="lname" required><br>
+                    <br> 
+                    <label for="email" id="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br>
+                    <br>
+                    <label for="password" id="password">Password:</label>
+                    <input type="password" id="password" name="password" required maxlength="8" placeholder="Enter your password"><br>
+                    <br>
+                    <label for="dob" id="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required start="2000-01-01"><br>
+                    <br>
+                    <!----gender---->
+                    <label for="gender" id="gender">Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male:</label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female:</label>
+                    <label for="other" id="other">Other:</label>
+                    <input type="radio" id="other" name="gender" value="other" required><br>
+                    <br>
+                    <!----courses dropdown---->
+                    <label for="courses" id="courses">Courses:</label>
+                    <select id="courses" name="courses" required>
+                        <option value="">Select a course</option>
+                        <option value="web development">HTML</option>
+                        <option value="data science">CSS</option>
+                        <option value="cyber security">JAVA SCRIPT</option>
+                    </select><br>
+                    <br>
+                    <!----checkbox---->
+                    <label for="interests" id="interests">Interests:</label>
+                    <input type="checkbox" id="interests" name="interests" value="programming" required>
+                    <label for="interests">Programming</label>
+                    <input type="checkbox" id="interests" name="interests" value="design" required>
+                    <label for="interests">Design</label>
+                    <input type="checkbox" id="interests" name="interests" value="marketing" required>
+                    <label for="interests">Marketing</label><br>
+                    <br>
+                    <label for="text" id="text">Additional Information:</label>
+                    <textarea id="text" name="text" rows="4" cols="50" placeholder="comment here..." maxlength="200"></textarea><br>
+                    <br>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                    <br>
+                    <br>
+                </fieldset>
+            </form>
+
+        </main>
+    </body>
+
+
+
+
+
+</html>
