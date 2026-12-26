@@ -1,0 +1,40 @@
+body{
+    background-color: gray;
+    margin : 0;
+    padding : 0;
+    font-family: Arial, sans-serif;
+}
+h1,h2 {
+    color:red;
+}
+#main-title{
+    text-tranformation: uppercase;
+
+}
+.card {
+    background-color:azure;
+}
+header{
+    background-color: brown;
+    color:aliceblue;
+    padding: 10;
+}
+header nav{ 
+    color:aqua;
+    border-radius: 5;
+    padding: 4;
+    margin: 20px;
+    font-size: 20px;
+    text-decoration: none;
+
+}
+header img {
+    border-radius: 80em;
+    size: 10rem;
+    
+}
+footer{
+    background-color: hsla(33, 85%, 8%, 0.45);
+    color: white;
+    text-align: center;
+}
